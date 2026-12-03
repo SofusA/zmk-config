@@ -169,10 +169,10 @@
             bindings = <
         //╭──────────┬──────────┬──────────┬──────────┬──────────╮   ╭──────────┬──────────┬──────────┬──────────┬──────────╮
         //│          │          │          │          │          │   │          │          │          │          │          │
-            &trans   &mkp LCLK &mmv MOVE_UP  &mkp RCLK  &trans         &trans     &kp LC(N1) &kp LC(N2) &kp LC(N3) &trans
+            &trans     &kp NUBS   &kp UNDER  &kp MINUS  &trans         &trans     &kp LC(N1) &kp LC(N2) &kp LC(N3) &trans
         //├──────────┼──────────┼──────────┼──────────┼──────────┤   ├──────────┼──────────┼──────────┼──────────┼──────────┤
         //│          │          │          │          │          │   │          │          │          │          │          │
-         &trans  &mmv MOVE_LEFT &mmv MOVE_DOWN &mmv MOVE_RIGHT &trans  &kp LS(LC(W)) &kp LS(LC(TAB)) &kp LC(W) &kp LC(TAB) &trans
+            &kp ASTRK  &kp FSLH   &kp CARET  &kp AMPS   &kp PIPE       &kp LS(LC(W)) &kp LS(LC(TAB)) &kp LC(W) &kp LC(TAB) &trans
         //├──────────┼──────────┼──────────┼──────────┼──────────┤   ├──────────┼──────────┼──────────┼──────────┼──────────┤
         //│          │          │          │          │          │   │          │          │          │          │          │
             &trans     &kp LC(Z)  &copy      &paste     &mkp MCLK      &trans     &trans     &trans  &kp LS(LC(I)) &trans
